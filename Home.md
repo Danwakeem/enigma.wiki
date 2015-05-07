@@ -1,3 +1,3 @@
 **Current Version:**      1.0
 
-**Next Planned Version:** 1.1
+**Next Planned Version:** [1.1](https://github.com/Danwakeem/enigma/wiki/v1.1-Changelog)
